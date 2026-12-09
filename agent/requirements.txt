@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+redis
+onnxruntime-genai
+huggingface-hub
